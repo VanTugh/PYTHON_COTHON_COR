@@ -1,0 +1,51 @@
+1. Tìm kiếm mù (Blind Search)
+➤ Không sử dụng thông tin nào về đích đến.
+Chỉ dựa vào cấu trúc đồ thị và quy tắc mở rộng trạng thái.
+
+✅ Depth First Search (DFS – Tìm kiếm theo chiều sâu)
+Duyệt càng sâu càng tốt trước khi quay lại.
+
+Sử dụng ngăn xếp (stack) hoặc đệ quy.
+
+Bộ nhớ thấp nhưng dễ rơi vào vòng lặp hoặc không tìm thấy lời giải ngắn nhất.
+
+✅ Breadth First Search (BFS – Tìm kiếm theo chiều rộng)
+Duyệt từng tầng một theo cấp độ.
+
+Sử dụng hàng đợi (queue).
+
+Tìm được lời giải tối ưu (nếu chi phí bằng nhau), nhưng tốn nhiều bộ nhớ.
+
+🧠 2. Tìm kiếm có heuristic (Heuristic Search)
+➤ Sử dụng thông tin đánh giá, giúp hướng dẫn quá trình tìm kiếm đến đích nhanh hơn.
+✅ Hill Climbing
+Luôn chọn trạng thái có đánh giá tốt nhất (cao nhất) tại mỗi bước.
+
+Nhanh nhưng dễ kẹt tại cực trị cục bộ (local maximum).
+
+✅ Best-First Search
+Ưu tiên mở rộng trạng thái có giá trị heuristic tốt nhất.
+
+Cũng có thể kẹt như Hill Climbing nếu không xử lý tốt.
+
+✅ Greedy Search
+Ưu tiên mở rộng trạng thái gần đích nhất theo ước lượng h(n).
+
+Có thể nhanh nhưng không đảm bảo tối ưu.
+
+✅ A Search*
+Sử dụng tổng chi phí: f(n) = g(n) + h(n)
+
+g(n): chi phí từ gốc đến n.
+
+h(n): chi phí ước lượng từ n đến đích.
+
+A* là thuật toán tìm kiếm hiệu quả nhất và tối ưu, nếu h(n) đánh giá không vượt quá thực tế.
+
+📝 So sánh nhanh:
+Thuật toán	Heuristic	Tối ưu	Nhanh	Bộ nhớ
+DFS	              ❌	❌	✅	✅
+BFS	              ❌	✅	❌	❌
+Hill Climbing	      ✅	❌	✅	✅
+Greedy	              ✅	❌	✅	✅
+A*	              ✅	✅	✅	❌

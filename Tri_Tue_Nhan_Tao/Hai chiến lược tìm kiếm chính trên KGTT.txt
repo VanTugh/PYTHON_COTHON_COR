@@ -1,0 +1,55 @@
+Hai chiến lược tìm kiếm chính trên KGTT:
+1. Tìm kiếm hướng từ dữ liệu (Data-driven Search – Forward Chaining)
+Còn gọi là: Suy diễn tiến.
+
+Xuất phát từ các dữ kiện (facts) ban đầu.
+
+Dựa vào tập luật và kiến thức có sẵn, áp dụng lần lượt để suy diễn ra tri thức mới cho đến khi đạt được mục tiêu.
+
+🧠 Ứng dụng điển hình:
+
+Hệ chuyên gia.
+
+Các hệ thống suy luận dựa trên luật (rule-based systems).
+
+📌 Ví dụ:
+Giả sử bạn biết:
+
+Nếu trời mưa → đường trơn.
+
+Nếu đường trơn → dễ tai nạn.
+
+Bạn biết "trời đang mưa", thì hệ thống sẽ:
+
+Suy ra "đường trơn" → suy ra "dễ tai nạn".
+
+2. Tìm kiếm hướng từ mục tiêu (Goal-driven Search – Backward Chaining)
+Còn gọi là: Suy diễn lùi.
+
+Bắt đầu từ mục tiêu (goals) mà bạn muốn đạt được.
+
+Hệ thống sẽ truy ngược lại để kiểm tra xem có thể đạt được mục tiêu đó từ các dữ kiện ban đầu không.
+
+📌 Ví dụ:
+Bạn muốn kiểm tra "có dễ tai nạn không?".
+→ Hệ thống kiểm tra điều kiện đó có đúng không → cần biết "đường trơn".
+→ Cần biết "trời mưa" không → nếu đúng thì mục tiêu đạt được.
+
+🧠 Ứng dụng điển hình:
+
+Máy chứng minh định lý.
+
+Trí tuệ nhân tạo logic.
+
+Các hệ thống giải thích (expert systems như Prolog).
+
+📊 Hình ảnh minh họa (bên dưới slide)
+Data Directed (hướng từ dữ liệu): đi từ các điểm dữ liệu ở trên xuống dần tới mục tiêu.
+
+Goal Directed (hướng từ mục tiêu): đi từ mục tiêu ngược lên phía dữ liệu để tìm cách chứng minh/chuyển đổi.
+
+🧠 Kết luận:
+Đặc điểm	Hướng dữ liệu (Forward)	        Hướng mục tiêu (Backward)
+Bắt đầu từ	Dữ liệu đầu vào	                Mục tiêu cần đạt
+Cách hoạt động	Suy diễn ra tri thức mới	Truy ngược điều kiện cần
+Ứng dụng	Hệ chuyên gia	                Hệ suy luận logic
